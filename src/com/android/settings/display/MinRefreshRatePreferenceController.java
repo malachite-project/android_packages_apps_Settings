@@ -111,8 +111,13 @@ public class MinRefreshRatePreferenceController extends BasePreferenceController
 
     @Override
     public void updateState(Preference preference) {
-        final float currentValue = Settings.System.getFloat(mContext.getContentResolver(),
+        final float setting = Settings.System.getFloat(mContext.getContentResolver(),
                 MIN_REFRESH_RATE, 60.00f);
+        // Infinity means the highest rate ("Force peak refresh rate" in Developer options and
+        // restored backups write it). Shown as the lowest entry, the list read "60 Hz" while
+        // the display was held at its peak.
+        final float currentValue = Float.isInfinite(setting) && !mRates.isEmpty()
+                ? mRates.get(0) : setting;
         final float peak = getPeakRefreshRate();
         final List<String> entries = new ArrayList<>();
         final List<String> values = new ArrayList<>();
