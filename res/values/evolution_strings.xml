@@ -216,6 +216,14 @@
     <string name="app_volume_title">Per-app volume control</string>
     <string name="app_volume_summary">Show per-app volume button into volume dialog</string>
 
+    <!-- Volume Steps -->
+    <string name="volume_steps_title">Volume Steps</string>
+    <string name="volume_steps_summary">Control the granularity of each stream</string>
+    <string name="max_music_volume_title">Media</string>
+    <string name="max_call_volume_title">Calls</string>
+    <string name="max_alarm_volume_title">Alarms</string>
+    <string name="steps_unit">steps</string>
+
     <!-- Force LTE_CA -->
     <string name="force_lte_ca_title">Carrier aggregation</string>
     <string name="force_lte_ca_summary">Enhances LTE bandwidth by aggregating supported bands</string>
@@ -421,4 +429,15 @@
     <string name="battery_saver_dark_theme_summary">Dark theme turns on and stays on while Battery Saver is on. Saves the most battery on OLED screens.</string>
     <!-- Not shown in the UI; describes the preference for the settings API -->
     <string name="battery_saver_dark_theme_purpose">Controls whether Battery Saver turns on dark theme and prevents changing it until Battery Saver turns off.</string>
+
+    <!-- Lock screen display timeout -->
+    <string name="lockscreen_display_timeout_title">Lock screen timeout</string>
+    <string name="lockscreen_display_timeout_10s">10 seconds (default)</string>
+    <string name="lockscreen_display_timeout_15s">15 seconds</string>
+    <string name="lockscreen_display_timeout_30s">30 seconds</string>
+    <string name="lockscreen_display_timeout_1m">1 minute</string>
+    <string name="lockscreen_display_timeout_2m">2 minutes</string>
+    <string name="lockscreen_display_timeout_5m">5 minutes</string>
+    <string name="lockscreen_display_timeout_10m">10 minutes</string>
+    <string name="lockscreen_display_timeout_30m">30 minutes</string>
 </resources>
