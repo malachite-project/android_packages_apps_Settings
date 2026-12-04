@@ -496,6 +496,7 @@ public abstract class DashboardFragment extends SettingsPreferenceFragment
         displayResourceTiles();
 
         refreshDashboardTiles(tag);
+        IconTinterUtils.tintIcons(getPreferenceScreen(), getContext());
 
         final Activity activity = getActivity();
         if (activity != null) {
